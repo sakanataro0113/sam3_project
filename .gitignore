@@ -151,3 +151,9 @@ Thumbs.db
 # BPE vocabulary files
 *.bpe
 *.vocab
+
+# 仮想環境は絶対に入れない
+virtual_env/
+
+# assetsの中の画像フォルダだけ無視する（自分のテストデータ用）
+assets/images/
